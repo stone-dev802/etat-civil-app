@@ -1,0 +1,854 @@
+{
+  "naissances": [
+    {
+      "id": "e668a39b-6ffc-48b2-9da7-ddc9d005904c",
+      "numero": "2024-0056",
+      "date_naissance": "2024-05-20",
+      "nom": "LEROY",
+      "prenom": "Emma",
+      "lieu": "k.nXIO",
+      "pere": "LEROY Jean",
+      "mere": "nkolo Bikie",
+      "sexe": "F",
+      "statut": "valide",
+      "commune": "yaounde",
+      "created_at": "2024-05-20T10:30:00Z"
+    },
+    {
+      "id": "885d72a6-6ebf-4d54-be71-d4f341ab1ddb",
+      "numero": "2024-0055",
+      "date_naissance": "2024-05-19",
+      "nom": "KOUADIO",
+      "prenom": "Yao",
+      "lieu": "Yamoussoukro",
+      "pere": "KOUADIO Konian",
+      "mere": "AKA Agjo",
+      "sexe": "F",
+      "statut": "valide",
+      "commune": "Yamoussoukro",
+      "created_at": "2024-05-19T09:15:00Z"
+    },
+    {
+      "id": "67359722-91bf-49e8-bf68-82d930641be8",
+      "numero": "2024-0054",
+      "date_naissance": "2024-05-18",
+      "nom": "TRAORÉ",
+      "prenom": "Mariam",
+      "lieu": "Bouaké",
+      "pere": "TRAORÉ Issa",
+      "mere": "OUATTARA Fatou",
+      "sexe": "F",
+      "statut": "en_attente",
+      "commune": "Bouaké",
+      "created_at": "2024-05-18T08:00:00Z"
+    },
+    {
+      "id": "2ecc4451-0ecf-41ac-b825-307606b52a7c",
+      "numero": "2024-0053",
+      "date_naissance": "2024-05-17",
+      "nom": "N'GUESSAN",
+      "prenom": "Koffi",
+      "lieu": "Daloa",
+      "pere": "N'GUESSAN Brou",
+      "mere": "AMANI Clara",
+      "sexe": "M",
+      "statut": "valide",
+      "commune": "Daloa",
+      "created_at": "2024-05-17T11:00:00Z"
+    },
+    {
+      "id": "f0b2aac9-01d8-4664-ac7d-8dfc1b3f0770",
+      "numero": "2024-0052",
+      "date_naissance": "2024-05-16",
+      "nom": "DIABY",
+      "prenom": "Awa",
+      "lieu": "Korhogo",
+      "pere": "DIABY Aboubacar",
+      "mere": "FOFANA Mariame",
+      "sexe": "F",
+      "statut": "en_cours",
+      "commune": "Korhogo",
+      "created_at": "2024-05-16T07:45:00Z"
+    },
+    {
+      "id": "f223ebb3-6e34-42db-bb10-c4c9759a67b8",
+      "numero": "2024-0051",
+      "date_naissance": "2024-05-15",
+      "nom": "BAKAYOKO",
+      "prenom": "Ibrahim",
+      "lieu": "Man",
+      "pere": "BAKAYOKO Fousseyni",
+      "mere": "CAMARA Aminata",
+      "sexe": "M",
+      "statut": "valide",
+      "commune": "Man",
+      "created_at": "2024-05-15T14:20:00Z"
+    },
+    {
+      "id": "ec7d9f61-4233-4bc7-b133-4f8f6f5a7800",
+      "numero": "2024-0050",
+      "date_naissance": "2024-05-14",
+      "nom": "ZONGO",
+      "prenom": "Salif",
+      "lieu": "San-Pédro",
+      "pere": "ZONGO Adama",
+      "mere": "COULIBALY Rokia",
+      "sexe": "M",
+      "statut": "en_attente",
+      "commune": "San-Pédro",
+      "created_at": "2024-05-14T09:30:00Z"
+    },
+    {
+      "id": "dccf90b7-2c75-4f0a-9817-9ca7e8fe307b",
+      "numero": "2024-0049",
+      "date_naissance": "2024-05-13",
+      "nom": "KONAN",
+      "prenom": "Émilie",
+      "lieu": "Abidjan",
+      "pere": "KONAN Brice",
+      "mere": "ANOH Else",
+      "sexe": "F",
+      "statut": "valide",
+      "commune": "Abidjan",
+      "created_at": "2024-05-13T16:00:00Z"
+    }
+  ],
+  "mariages": [
+    {
+      "id": "8c5f6385-5723-4c90-9e1a-812f5ba49cf5",
+      "numero": "M-2024-0089",
+      "date_mariage": "2024-05-18",
+      "epoux_nom": "BIYA",
+      "epoux_prenom": "Celestin",
+      "epouse_nom": "ETO'O",
+      "epouse_prenom": "Marie",
+      "lieu": "Abidjan",
+      "commune": "Abidjan",
+      "statut": "valide",
+      "created_at": "2024-05-18T10:00:00Z"
+    },
+    {
+      "id": "6f2537a2-c1a5-41fb-8e5c-b906a9f27609",
+      "numero": "M-2024-0088",
+      "date_mariage": "2024-05-15",
+      "epoux_nom": "MVONDO",
+      "epoux_prenom": "Jean",
+      "epouse_nom": "NGO",
+      "epouse_prenom": "Berthe",
+      "lieu": "Yaoundé",
+      "commune": "Yaoundé",
+      "statut": "en_attente",
+      "created_at": "2024-05-15T14:00:00Z"
+    },
+    {
+      "id": "aa503ced-52f9-4e16-8ed1-276ca5c71fc8",
+      "numero": "M-2024-0087",
+      "date_mariage": "2024-05-10",
+      "epoux_nom": "KONAN",
+      "epoux_prenom": "Brice",
+      "epouse_nom": "ANOH",
+      "epouse_prenom": "Élise",
+      "lieu": "Abidjan",
+      "commune": "Abidjan",
+      "statut": "valide",
+      "created_at": "2024-05-10T09:00:00Z"
+    },
+    {
+      "id": "33d66d68-ca1d-4730-87f9-e6382d7dd692",
+      "numero": "M-2024-0086",
+      "date_mariage": "2024-05-08",
+      "epoux_nom": "OUATTARA",
+      "epoux_prenom": "Ibrahim",
+      "epouse_nom": "DIALLO",
+      "epouse_prenom": "Kadiatou",
+      "lieu": "Yamoussoukro",
+      "commune": "Yamoussoukro",
+      "statut": "en_cours",
+      "created_at": "2024-05-08T11:00:00Z"
+    },
+    {
+      "id": "10201ba9-1045-4d99-ad42-8984663e3f30",
+      "numero": "M-2024-0085",
+      "date_mariage": "2024-05-05",
+      "epoux_nom": "TOURÉ",
+      "epoux_prenom": "Mamadou",
+      "epouse_nom": "CAMARA",
+      "epouse_prenom": "Aïssatou",
+      "lieu": "Man",
+      "commune": "Man",
+      "statut": "valide",
+      "created_at": "2024-05-05T15:30:00Z"
+    }
+  ],
+  "deces": [
+    {
+      "id": "a721e9e9-5819-4762-9758-c3f204365773",
+      "numero": "D-2024-0234",
+      "date_deces": "2024-05-20",
+      "nom": "FOUDA",
+      "prenom": "Martine Isabelle",
+      "lieu": "Abidjan",
+      "commune": "Abidjan",
+      "age": 67,
+      "cause": "Maladie",
+      "statut": "en_attente",
+      "created_at": "2024-05-20T08:00:00Z"
+    },
+    {
+      "id": "020d631a-5306-463f-9dd6-2422e7e1df51",
+      "numero": "D-2024-0233",
+      "date_deces": "2024-05-18",
+      "nom": "KOUAME",
+      "prenom": "Alexis",
+      "lieu": "Tsinga",
+      "commune": "Yaoundé II (Tsinga)",
+      "age": 54,
+      "cause": "Accident",
+      "statut": "valide",
+      "created_at": "2024-05-18T09:15:00Z"
+    },
+    {
+      "id": "055b747f-233a-45c5-8185-6a413095d839",
+      "numero": "D-2024-0232",
+      "date_deces": "2024-05-15",
+      "nom": "SISSOKO",
+      "prenom": "Mariam",
+      "lieu": "Daloa",
+      "commune": "Daloa",
+      "age": 82,
+      "cause": "Vieillesse",
+      "statut": "valide",
+      "created_at": "2024-05-15T10:00:00Z"
+    },
+    {
+      "id": "5d2d7fd8-db16-4d6a-8271-778c6dfa7c1e",
+      "numero": "D-2024-0231",
+      "date_deces": "2024-05-12",
+      "nom": "KONE",
+      "prenom": "Souleymane",
+      "lieu": "Abidjan",
+      "commune": "Abidjan",
+      "age": 45,
+      "cause": "Maladie",
+      "statut": "rejete",
+      "created_at": "2024-05-12T07:30:00Z"
+    }
+  ],
+  "demandes": [
+    {
+      "id": "92e5c04d-d2e2-4541-a0dd-e642f46abae6",
+      "numero": "DEM-2024-0156",
+      "type_document": "Copie intégrale",
+      "type_acte": "Naissance",
+      "statut": "en_cours",
+      "date_reception": "2024-05-20",
+      "heure_reception": "09:42",
+      "requerant_nom": "Marie Claire Dupont",
+      "requerant_telephone": "+225 07 00 12 34 56",
+      "requerant_email": "marie.dupont@email.com",
+      "lien_acte": "Titulaire",
+      "piece_identite": "CNI — N° CI-0045-2022",
+      "titulaire": "Marie Claire Dupont",
+      "date_naissance_titulaire": "12/03/1990",
+      "commune_acte": "Abidjan",
+      "numero_acte_ref": "2024-0023",
+      "created_at": "2024-05-20T09:42:00Z"
+    },
+    {
+      "id": "d4b6f78d-f9ec-49ce-86fc-e54abf5c7eab",
+      "numero": "DEM-2024-0155",
+      "type_document": "Extrait",
+      "type_acte": "Mariage",
+      "statut": "valide",
+      "date_reception": "2024-05-19",
+      "heure_reception": "10:15",
+      "requerant_nom": "Jean Paul Martin",
+      "requerant_telephone": "+225 05 11 22 33 44",
+      "requerant_email": "jp.martin@email.com",
+      "lien_acte": "Époux",
+      "piece_identite": "CNI — N° CI-0033-2021",
+      "titulaire": "Jean Paul Martin",
+      "date_naissance_titulaire": "05/07/1985",
+      "commune_acte": "Yamoussoukro",
+      "numero_acte_ref": "2023-0089",
+      "created_at": "2024-05-19T10:15:00Z"
+    },
+    {
+      "id": "490bda89-1957-4456-aab1-4b295d1218ca",
+      "numero": "DEM-2024-0154",
+      "type_document": "Copie intégrale",
+      "type_acte": "Décès",
+      "statut": "en_attente",
+      "date_reception": "2024-05-18",
+      "heure_reception": "14:30",
+      "requerant_nom": "Lucie Bernard",
+      "requerant_telephone": "+225 01 55 66 77 88",
+      "requerant_email": "lucie.bernard@email.com",
+      "lien_acte": "Enfant",
+      "piece_identite": "Passeport — N° A1234567",
+      "titulaire": "Bernard Louis",
+      "date_naissance_titulaire": "22/11/1942",
+      "commune_acte": "Bouaké",
+      "numero_acte_ref": "2024-0010",
+      "created_at": "2024-05-18T14:30:00Z"
+    },
+    {
+      "id": "29c2e963-94df-41da-be8f-efb297a1d99d",
+      "numero": "DEM-2024-0153",
+      "type_document": "Extrait",
+      "type_acte": "Naissance",
+      "statut": "rejete",
+      "date_reception": "2024-05-17",
+      "heure_reception": "08:00",
+      "requerant_nom": "Thomas Leroy",
+      "requerant_telephone": "+225 07 99 88 77 66",
+      "requerant_email": "thomas.leroy@email.com",
+      "lien_acte": "Titulaire",
+      "piece_identite": "CNI — N° CI-0012-2020",
+      "titulaire": "Thomas Leroy",
+      "date_naissance_titulaire": "14/08/1995",
+      "commune_acte": "Daloa",
+      "numero_acte_ref": "2024-0005",
+      "created_at": "2024-05-17T08:00:00Z"
+    },
+    {
+      "id": "8c39205d-e092-47cf-b9b2-1463ae7591c1",
+      "numero": "DEM-2024-0152",
+      "type_document": "Copie intégrale",
+      "type_acte": "Mariage",
+      "statut": "en_cours",
+      "date_reception": "2024-05-16",
+      "heure_reception": "11:20",
+      "requerant_nom": "Aminata Koné",
+      "requerant_telephone": "+225 05 44 33 22 11",
+      "requerant_email": "aminata.kone@email.com",
+      "lien_acte": "Épouse",
+      "piece_identite": "CNI — N° CI-0078-2023",
+      "titulaire": "Aminata Koné",
+      "date_naissance_titulaire": "30/01/1990",
+      "commune_acte": "Abidjan",
+      "numero_acte_ref": "2023-0145",
+      "created_at": "2024-05-16T11:20:00Z"
+    },
+    {
+      "id": "5bcbf61c-5183-4816-addd-899955e95ae9",
+      "numero": "DEM-2024-0151",
+      "type_document": "Acte numérisé",
+      "type_acte": "Naissance",
+      "statut": "valide",
+      "date_reception": "2024-05-15",
+      "heure_reception": "09:00",
+      "requerant_nom": "Koffi N'Guessan",
+      "requerant_telephone": "+225 07 11 00 99 88",
+      "requerant_email": "koffi.nguessan@email.com",
+      "lien_acte": "Titulaire",
+      "piece_identite": "CNI — N° CI-0055-2022",
+      "titulaire": "Koffi N'Guessan",
+      "date_naissance_titulaire": "17/05/2024",
+      "commune_acte": "Daloa",
+      "numero_acte_ref": "2024-0053",
+      "created_at": "2024-05-15T09:00:00Z"
+    },
+    {
+      "id": "998b1b8d-ee85-47b9-94bb-5b1425dfc2a3",
+      "numero": "DEM-2024-0150",
+      "type_document": "Rectification",
+      "type_acte": "Décès",
+      "statut": "en_attente",
+      "date_reception": "2024-05-14",
+      "heure_reception": "16:45",
+      "requerant_nom": "Fatoumata Diallo",
+      "requerant_telephone": "+225 01 77 88 99 00",
+      "requerant_email": "f.diallo@email.com",
+      "lien_acte": "Conjoint",
+      "piece_identite": "CNI — N° CI-0091-2023",
+      "titulaire": "Diallo Ibrahima",
+      "date_naissance_titulaire": "01/01/1955",
+      "commune_acte": "Korhogo",
+      "numero_acte_ref": "2024-0232",
+      "created_at": "2024-05-14T16:45:00Z"
+    }
+  ],
+  "delivrances": [
+    {
+      "id": "86dc1048-64ad-4a1e-9956-6eaeba280475",
+      "numero": "DEL-2024-0089",
+      "demande_numero": "DEM-2024-0155",
+      "type_document": "Extrait Mariage",
+      "requerant": "Jean Paul Martin",
+      "date_delivrance": "2024-05-20",
+      "mode": "Présentiel",
+      "statut": "livre",
+      "created_at": "2024-05-20T14:00:00Z"
+    },
+    {
+      "id": "79df6145-8682-4584-aff6-4c9bdc431f40",
+      "numero": "DEL-2024-0088",
+      "demande_numero": "DEM-2024-0151",
+      "type_document": "Acte numérisé Naissance",
+      "requerant": "Koffi N'Guessan",
+      "date_delivrance": "2024-05-19",
+      "mode": "Email",
+      "statut": "livre",
+      "created_at": "2024-05-19T11:00:00Z"
+    },
+    {
+      "id": "3e7a1913-854c-49eb-aec9-358db715a877",
+      "numero": "DEL-2024-0087",
+      "demande_numero": "DEM-2024-0149",
+      "type_document": "Copie intégrale Naissance",
+      "requerant": "Awa Traoré",
+      "date_delivrance": "2024-05-18",
+      "mode": "Présentiel",
+      "statut": "en_attente",
+      "created_at": "2024-05-18T15:30:00Z"
+    }
+  ],
+  "utilisateurs": [
+    {
+      "id": "a5187750-10a1-467d-adae-9f55a51db85c",
+      "nom": "Stone",
+      "email": "stone@etatcivil.cm",
+      "role": "Administrateur",
+      "commune": "Yaoundé",
+      "statut": "actif",
+      "password": "$2b$10$6ywZI0EVity0xhaZKeTqlebdOVmR7Bptk3SEPZECc.OQCcpdlHam.",
+      "created_at": "2026-06-19T10:23:37.481Z"
+    },
+    {
+      "id": "07fc9f4f-4347-4b15-8fb3-1eec19fc7bc1",
+      "nom": "kelvyn",
+      "email": "kelvyn@etatcivil.cm",
+      "role": "Superviseur",
+      "commune": "Yaoundé I (Nlongkak/Etoudi)",
+      "statut": "actif",
+      "password": "$2b$10$Nmj7ItQ9Jgt0IGgpwo6L2.fH.5xfwhp.Rkug2yYkMyJsPYY5Fx.Di",
+      "created_at": "2026-06-19T10:26:12.381Z"
+    },
+    {
+      "id": "5125cfaa-ec42-4780-b57e-efc0b43b9a25",
+      "nom": "Koh Valere",
+      "email": "valere@etatcivil.cm",
+      "role": "Agent",
+      "commune": "Yaoundé II (Tsinga)",
+      "statut": "actif",
+      "password": "$2b$10$SVGEpye6Jj3CZ/hpS8gZPORzSasCo2698DNECH/7AAFDXI8hIfbXS",
+      "created_at": "2026-06-19T10:26:50.074Z"
+    },
+    {
+      "id": "3990f328-abcd-40d4-a913-fb68c45e37b7",
+      "nom": "M.CHAHIE T.",
+      "email": "chahie@etatcivil.cm",
+      "role": "Administrateur",
+      "commune": "Yaoundé VII (Nkolbisson)",
+      "statut": "actif",
+      "password": "$2b$10$g9CTilk89Nfk0sYyL3nePOteeud3W.KTOxQJG.8EQP6ZidyY6j0MO",
+      "created_at": "2026-06-19T10:29:14.724Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "a6061d10-0a8f-40fb-9b1d-5f788181e33d",
+      "user_id": "a5187750-10a1-467d-adae-9f55a51db85c",
+      "user_nom": "Stone",
+      "type": "eloge",
+      "message": "Merci j'aime le style et la simplicite d'affichages",
+      "page": "/",
+      "note": 4,
+      "statut": "nouveau",
+      "created_at": "2026-06-24T09:31:24.813Z"
+    },
+    {
+      "id": "9757bdbe-8332-4b48-8fc9-f9cfe753df25",
+      "user_id": "a5187750-10a1-467d-adae-9f55a51db85c",
+      "user_nom": "Stone",
+      "type": "eloge",
+      "message": "qwerty",
+      "page": "/delivrances",
+      "note": 3,
+      "statut": "nouveau",
+      "created_at": "2026-06-19T14:04:56.963Z"
+    },
+    {
+      "id": "bb117f93-fd1f-4065-9fbd-553c10e34dec",
+      "user_id": "9fb7ada7-128a-4e01-b60b-c1364d5144bf",
+      "user_nom": "Amara Koffi",
+      "type": "eloge",
+      "message": "j'aime avec quelle simplcite le systeme est gerer\n",
+      "page": "/parametres",
+      "note": 3,
+      "statut": "nouveau",
+      "created_at": "2026-06-19T10:02:47.321Z"
+    }
+  ],
+  "permissions": {
+    "Administrateur": {
+      "dashboard": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "naissances": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "mariages": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "deces": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "demandes": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "delivrances": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "archives": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "statistiques": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "utilisateurs": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "parametres": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": true,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      }
+    },
+    "Officier": {
+      "dashboard": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "naissances": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "mariages": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "deces": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "demandes": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "delivrances": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "archives": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "statistiques": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": true
+      },
+      "utilisateurs": {
+        "voir": false,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      },
+      "parametres": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      }
+    },
+    "Agent": {
+      "dashboard": {
+        "voir": true,
+        "creer": true,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "naissances": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "mariages": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "deces": {
+        "voir": true,
+        "creer": true,
+        "modifier": true,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "demandes": {
+        "voir": true,
+        "creer": true,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "delivrances": {
+        "voir": false,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      },
+      "archives": {
+        "voir": true,
+        "creer": true,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "statistiques": {
+        "voir": false,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      },
+      "utilisateurs": {
+        "voir": false,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      },
+      "parametres": {
+        "voir": false,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": false,
+        "imprimer": false,
+        "valider": false
+      }
+    },
+    "Superviseur": {
+      "dashboard": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "naissances": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "mariages": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "deces": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "demandes": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "delivrances": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "archives": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "statistiques": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "utilisateurs": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      },
+      "parametres": {
+        "voir": true,
+        "creer": false,
+        "modifier": false,
+        "supprimer": false,
+        "exporter": true,
+        "imprimer": true,
+        "valider": false
+      }
+    }
+  }
+}

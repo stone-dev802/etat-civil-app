@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.venv/
+env/
+__pycache__/
+target/
+build/
+vendor/
+.vscode/
+.idea/
